@@ -1,0 +1,15 @@
+{
+  "doctors": [],
+  "reports": [
+    {
+      "id": "1",
+      "patientName": "sagar chauhan",
+      "patientEmail": "sagar@gmail.com",
+      "patientPhone": "541248358155",
+      "imageUrl": "/uploads/1773559917526_childhood_pic.png",
+      "prediction": "No acute findings. (Demo prediction)",
+      "uploadedBy": "amit mahto",
+      "createdAt": "2026-03-15T07:31:57.551Z"
+    }
+  ]
+}
